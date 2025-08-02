@@ -102,8 +102,9 @@ footer {
     background-color: #34495e;
     color: white;
     text-align: center;
-    padding: 10px;
-    position: fixed;
-    bottom: 0;
+    padding: 15px;
+    margin-top: 50px;
     width: 100%;
+    position: relative;
+    clear: both;
 }
